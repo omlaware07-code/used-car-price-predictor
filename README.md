@@ -3,7 +3,7 @@
 A small web app that estimates the resale price of a used car in India.
 Enter the car's details and it returns an estimated price with a likely range.
 
-**Live demo:** add the Streamlit link here after deploying.
+**Live demo:** PASTE_LINK_HERE
 
 ## How it works
 
